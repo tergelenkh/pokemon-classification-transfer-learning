@@ -36,11 +36,28 @@ Download from: https://www.kaggle.com/datasets/lantian773030/pokemonclassificati
 | MobileNetV2 (freeze)        | 0.75     | 0.78      | 0.77   | 0.75     |
 | EfficientNet-B0 (fine-tune) | 0.94     | 0.9       | 0.94   | 0,94     |
 
+### ResNet18 (freeze)
+Stable baseline. Fast to train since only the classifier is updated. Lower accuracy because feature extractor is not adapted to Pokémon images.
+
+![ResNet18 (freeze)](resnet18_freeze.png)
+### ResNet18 (fine-tune)
+Higher accuracy than freeze. Full model learns dataset-specific features. Slower training and needs smaller learning rate.
+
+![ResNet18 (fine-tune)](resnet18_finetune.png)
+### MobileNetV2 (freeze)
+Lightweight and fastest. Good for efficiency and low compute. Slightly lower accuracy compared to ResNet due to smaller capacity.
+
+![MobileNetV2 (freeze)](mobilenet.png)
+### EfficientNet-B0 (fine-tune)
+Best overall performance in most cases. Strong feature extraction improves accuracy. Slower than MobileNet but more efficient than larger models.
+
+![EfficientNet-B0 (fine-tune)](efficientnet.png)
+
 ---
 
 ## 5. Example Output
 
-
+![Result](result.png)
 
 ---
 
