@@ -34,7 +34,7 @@ Download from: https://www.kaggle.com/datasets/lantian773030/pokemonclassificati
 | ResNet18 (freeze)           | 0.76     | 0.79      | 0.77   | 0.75     |
 | ResNet18 (fine-tune)        | 0.94     | 0.94      | 0.94   | 0.95     |
 | MobileNetV2 (freeze)        | 0.75     | 0.78      | 0.77   | 0.75     |
-| EfficientNet-B0 (fine-tune) |          |           |        |          |
+| EfficientNet-B0 (fine-tune) | 0.94     | 0.9       | 0.94   | 0,94     |
 
 ---
 
